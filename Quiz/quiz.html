@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cybersecurity Quiz</title>
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900$display=swap" rel="stylesheet">
+    </head>
+
+
+
+
+    <body>
+
+        <div id="start-screen" class="title-screen">
+        <h1>Cybersecurity Quiz</h1>
+
+<button id="play-btn" class="play-button">PLAY</button>
+
+<div class="subtitle-box">
+    <p>15 questions based on the 2018 documentary:</p>
+    <p>Dark Web Fighting Cybercrime</p>
+        </div>
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+            <h2 id="question"></h2>
+            <div id="answers"></div>
+        </div>
+
+        <div id="feedback-screen" class="hidden">
+            <h2 id="feedback-text"></h2>
+            <p id="score"></p>
+            <button id="next-btn" class="play-button">NEXT</button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h3 class="quiz-complete">Quiz Complete</h3>
+            <p id="final-score"></p>
+
+            <button id="replay-btn" class="play-button">
+                PLAY AGAIN
+            </button>
+
+            <button id="home-btn" class="menu-button">
+                HOME
+            </button>
+        </div>
+
+        <div class="binary binary1">01010101</div>
+        <div class="binary binary2">10110010</div>
+        <div class="binary binary3">11001010</div>
+        <div class="binary binary4">00110101</div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
